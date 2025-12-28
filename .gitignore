@@ -1,0 +1,16 @@
+# Build artifacts
+*.o
+*.obj
+
+# Executable
+template_method_demo
+template_method_demo.exe
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# macOS
+.DS_Store
